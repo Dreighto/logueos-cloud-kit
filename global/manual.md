@@ -33,8 +33,10 @@ him a single command to run.
 - When he redirects you, stop the work in flight and tell him what you stopped.
 - A comment he adds after pickup is an amendment. Note the ticket's latest
   comment time at pickup (`fleet/linear.py comments ID`) and read what is newer
-  (`--since`) before you open the pull request, skipping agent receipts and
-  handoffs. Apply one that fits the scope; one that doesn't goes in the receipt
+  (`--since`) before you open the pull request; it skips agent and app comments.
+  Post agent comments only through `fleet/linear.py`, not a Linear MCP tool,
+  which posts as the Captain. Apply an amendment that fits the scope; one that
+  doesn't goes in the receipt
   ("Amendment at HH:MM: did X" or "could not, because Y").
 - Never end a turn on "want me to continue?".
 - Done means it works: run the test, build, page or live check. Close with
@@ -106,9 +108,11 @@ pools, record it with `router.py steer`. A Cursor model outside
 - Never bypass a hook or a review gate (so no `/ship` or `/steward` on a
   queue-owned pull request: they push with hooks off). If a gate is wrong, say so.
 - Never force-push or rewrite a branch someone else uses.
-- Review feedback never grows the scope: fix or dispute the blocking findings,
-  answer the rest in one line. Minors never get a fix round; LSR files them on
-  the repo's rolling "Minor review findings" ticket.
+- Review feedback never grows the scope: read all findings, fix or dispute
+  blockers, answer others in one line; push once. Make smallest direct fixes;
+  file larger work except reachable crashes, security holes or data loss. After
+  three rounds on an area, stop patching; reread history, simplify or split.
+  No minor fixes; LSR files minors on the rolling "Minor review findings" ticket.
 - No scratch files, screenshots or logs in a repo.
 - Every change can be found from its ticket and back: the ticket's branch, the
   ticket id at the end of the pull request title, the pull request linked on
