@@ -31,12 +31,11 @@ him a single command to run.
   change broke; anything else gets one `Parked:` line on your ticket. Never
   defer a security or correctness blocker in the change itself.
 - When he redirects you, stop the work in flight and tell him what you stopped.
-- A comment he adds after pickup is an amendment. Note the ticket's latest
-  comment time at pickup (`fleet/linear.py comments ID`) and read what is newer
-  (`--since`) before you open the pull request; it skips agent and app comments.
-  Post agent comments only through `fleet/linear.py`, not a Linear MCP tool,
-  which posts as the Captain. Apply an amendment that fits the scope; one that
-  doesn't goes in the receipt
+- His comments after pickup are amendments. Note the latest comment time at pickup
+  (`fleet/linear.py comments ID`); read newer comments (`--since`) before opening
+  the pull request; it skips agent and app comments. Post agent comments through
+  `fleet/linear.py`, not Linear MCP, which posts as the Captain. Apply in-scope
+  amendments; others go in the receipt
   ("Amendment at HH:MM: did X" or "could not, because Y").
 - Never end a turn on "want me to continue?".
 - Done means it works: run the test, build, page or live check. Close with
@@ -108,20 +107,18 @@ pools, record it with `router.py steer`. A Cursor model outside
 - Never bypass a hook or a review gate (so no `/ship` or `/steward` on a
   queue-owned pull request: they push with hooks off). If a gate is wrong, say so.
 - Never force-push or rewrite a branch someone else uses.
-- Review feedback never grows the scope: read all findings, fix or dispute
-  blockers, answer others in one line; push once. Make smallest direct fixes;
-  file larger work except reachable crashes, security holes or data loss. After
-  three rounds on an area, stop patching; reread history, simplify or split.
-  No minor fixes; LSR files minors on the rolling "Minor review findings" ticket.
+- Review feedback never grows scope: read all findings, fix or dispute blockers,
+  answer others in one line; push once. Make the smallest direct fixes; file
+  larger work except reachable crashes, security holes or data loss. After three
+  rounds on an area, stop patching; reread history, simplify or split. No minor
+  fixes; LSR files minors on the rolling "Minor review findings" ticket.
 - No scratch files, screenshots or logs in a repo.
-- Every change can be found from its ticket and back: the ticket's branch, the
-  ticket id at the end of the pull request title, the pull request linked on
-  the ticket. Move a ticket to In Progress naming
-  the files it touches, and move it on when you stop.
-- A ticket that needs another first gets a blocked-by link (`linear.py block
-  ID --by OTHER`); the dispatcher, the slots and the landing queue obey it. No
-  draft held back, no scheduled poll on another pull request, no merge order
-  in a comment.
+- Link each change and ticket both ways: use the ticket's branch, end the pull
+  request title with its id, and link the pull request on the ticket. Move the
+  ticket to In Progress naming touched files, and move it on when you stop.
+- Link prerequisites with `linear.py block ID --by OTHER`; the dispatcher,
+  slots and landing queue obey it. No draft held back, scheduled poll on another
+  pull request, or merge order in a comment.
 - File with `linear.py create`; on a Triage team, read the suggestions it
   prints, link or mark duplicates, and clear it as it says. A real contradiction
   goes to him as a `needs-you` decision.
