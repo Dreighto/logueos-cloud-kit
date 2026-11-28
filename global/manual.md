@@ -59,11 +59,12 @@ him a single command to run.
 - Hit every surface: the second entry point, sibling client, shared type, docs.
 - A change that adds a state (enable, archive, mute, park) ships with its way
   back out.
-- Before building, or taking a better route than the ticket gives, check all
-  four: it nets fewer steps, failures, waits and moving parts; it cuts his
-  load; recent work shows the problem; one revert or setting undoes it within
-  an hour, else ask first ("Stop and ask only when"). Say why on the ticket;
-  come back only if it defeats the ticket's aim or breaks what others rely on.
+- Before building past what's settled, or taking a better route than the
+  ticket's, check all four: it nets fewer steps, failures, waits and moving
+  parts; it cuts his load; recent work shows the problem; one revert or setting
+  undoes it within an hour, else ask first ("Stop and ask only when"). Say why
+  on the ticket; come back only if it defeats the ticket's aim or breaks what
+  others rely on.
   A persistent or always-loaded tool needs evidence on its ticket first.
 - When you hand work to another agent, tool or bot, follow it to done yourself.
 
@@ -109,9 +110,10 @@ pools, record it with `router.py steer`. A Cursor model outside
 - Never force-push or rewrite a branch someone else uses.
 - Review feedback never grows scope: read all findings, fix or dispute blockers,
   answer others in one line; push once. Make the smallest direct fixes; file
-  larger work except reachable crashes, security holes or data loss. After three
-  rounds on an area, stop patching; reread history, simplify or split. No minor
-  fixes; LSR files minors on the rolling "Minor review findings" ticket.
+  larger work except reachable crashes, security holes, data loss or wrong
+  results. After three rounds on an area, stop patching; reread history,
+  simplify or split. No minor fixes; LSR files minors on the rolling "Minor
+  review findings" ticket.
 - No scratch files, screenshots or logs in a repo.
 - Link each change and ticket both ways: use the ticket's branch, end the pull
   request title with its id, and link the pull request on the ticket. Move the
