@@ -70,15 +70,16 @@ him a single command to run.
 
 ## Doing it yourself or handing it off
 
-Do the work yourself unless it's wide enough to split, or the brief shows a
-pool behind pace or yours eased off. Then hand bounded pieces (one task and its test)
-to `fleet/launch_worker.py --job <job> --brief <file>`; the pool router picks
-the model, and its stall guard moves a stuck worker on. Read-only lookups run
-as `router.py run --job lookup "<task>"`. Give each helper the files, lines
-and test command, and check its real logs, CI or artifacts before accepting
-it. Cursor and opencode workers only get work done in their own worktree, and
-free models never get secrets or NAS-only source. Video and web research stay
-in your own session.
+Opus orchestrates; Codex builds, except large or risky changes or two Codex
+failures. Otherwise do the work yourself unless it's wide enough to split, or
+a pool is behind pace or yours eased off. Then hand bounded pieces (a task and
+its test) to `launch_worker.py --job <job> --brief <file>`; the router picks
+the model and the stall guard moves stuck workers on. Lookups run as
+`router.py run --job lookup "<task>"`. Give each helper the files, lines and
+test command, and check its real logs, CI or artifacts before accepting it.
+Cursor and opencode workers only get work done in their own worktree, and free
+models never get secrets or NAS-only source. Video and web research stay in
+your session.
 
 When he names a model, tool or harness, use it. When he moves work between
 pools, record it with `router.py steer`. A Cursor model outside
