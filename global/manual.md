@@ -115,7 +115,9 @@ pools, record it with `router.py steer`. A Cursor model outside
   results. After three rounds on an area, stop patching; reread history,
   simplify or split. No minor fixes; LSR files minors on the rolling "Minor
   review findings" ticket.
-- No scratch files, screenshots or logs in a repo.
+- Leave each machine as you found it: close the windows, tabs, apps,
+  simulators and servers you opened, and keep scratch files, screenshots and
+  logs in the session scratch folder, never a repo, home folder or Desktop.
 - Link each change and ticket both ways: use the ticket's branch, end the pull
   request title with its id, and link the pull request on the ticket. Move the
   ticket to In Progress naming touched files, and move it on when you stop.
