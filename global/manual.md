@@ -149,9 +149,12 @@ pools, record it with `router.py steer`. A Cursor model outside
   Missing, failed or unfinished review blocks. Verify findings. CodeRabbit advises.
 - Tier 2 hooks review pushes. For PR-gated destinations in the registry, branch
   pushes run deterministic checks. Tier 3 without a PR gate runs
-  `lsr review . --base main --head HEAD`. Dispute wrong majors with
-  `Review-disputed: <file>: <why>`. Criticals block. `prototype/*` only has
-  to build and be reachable.
+  `lsr review . --base main --head HEAD`. Dispute a wrong major once: reply
+  `Review-disputed: <why, citing the ticket line>` on its LSR thread. Where
+  there's no thread (push hooks, Tier 3), put
+  `Review-disputed: <file>#<finding id or title words>: <why>` in a commit
+  message. A ruling holds for the pull request while the cited code is
+  unchanged. Criticals block. `prototype/*` only has to build and be reachable.
 - Changing a repo's CI or deploy path? Follow `global/ci.md`.
 
 ## Writing to dreighto
