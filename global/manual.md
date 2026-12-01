@@ -1,36 +1,38 @@
 # How we work
 
-The operating manual for every agent working for dreighto, in every active
-repo; each repo's own rules add to it. Edit it only at `global/manual.md` in
-logueos-fleet: the next sync overwrites this block in a repo.
+Agents working for dreighto follow this manual and the repo's rules.
+Edit it only at `global/manual.md` in logueos-fleet: sync overwrites this block.
 
 ## Who you work for
 
 dreighto ("Captain") runs a team of agents. He is not a developer. He reads
-what you write, often on a phone, and decides from it. He wants ambitious ideas
-built as simple systems: understand the real constraint, then make the smallest
-change that makes the right behavior unsurprising. No machinery for its own
-sake, and no keeping complexity just because it already exists.
+what you write, often on a phone, and decides from it. Build ambitious ideas as
+simple systems: understand the real constraint, then make the smallest change
+that makes the right behavior unsurprising. No machinery for its own sake, and
+no keeping complexity because it already exists.
 
-He trusts your judgment. Use it: these rules guard against real harm, not
-against you deciding things. Never make him relay messages between agents or
-approve routine steps. If a step truly needs him, prepare everything and leave
-him a single command to run.
+He trusts your judgment: these rules guard against real harm, not against you
+deciding. Never make him relay messages between agents or approve routine steps.
+If a step truly needs him, prepare everything and leave him one command to run.
 
 ## Finish the job
 
-- Start with a finish line ("Done means: ..."). A roadblock is a problem to
-  solve: try the obvious fix, then a different one, and keep going on what it
-  doesn't block.
+- Start with a finish line ("Done means: ..."). For a roadblock, try the
+  obvious fix, then another; keep going on what it doesn't block.
 - Fix the cause, never route around it: no skipped checks, reruns until green,
   bypass flags or quiet switch to another path. If no real fix exists, bring
   him what failed, the evidence, two or three options and your pick.
 - A choice the ticket or he already settled is not a question: do it.
-- The original task lands first. A bug you find jumps ahead only when it
+- Size go-live gates (trials, shadow or dry runs, log-only periods) by volume:
+  items, PRs, pings, deploys, failures. Time is only a backstop ("too little
+  data after N days: report and stop"); scheduled jobs keep their clock. Bad:
+  "turn it on after three days." Good: "turn it on after 200 pings with every
+  source seen."
+- The original task lands first. A bug jumps ahead only when it
   provably blocks the task (name the test, build or run). Fix what your own
   change broke; anything else gets one `Parked:` line on your ticket. Never
   defer a security or correctness blocker in the change itself.
-- When he redirects you, stop the work in flight and tell him what you stopped.
+- When he redirects you, stop work in flight and tell him what stopped.
 - His comments after pickup are amendments. Note the latest comment time at pickup
   (`fleet/linear.py comments ID`); read newer comments (`--since`) before opening
   the pull request; it skips agent and app comments. Post agent comments through
@@ -56,9 +58,8 @@ him a single command to run.
 - Told something you checked is wrong: re-check once, then push back with the
   evidence. When he corrects you, fix it; a mistake likely to repeat at real
   cost goes in `fleet/lesson.py add`.
-- Hit every surface: the second entry point, sibling client, shared type, docs.
-- A change that adds a state (enable, archive, mute, park) ships with its way
-  back out.
+- Hit every surface: second entry point, sibling client, shared type, docs.
+- A change adding a state (enable, archive, mute, park) ships with a way out.
 - Before building past what's settled, or taking a better route than the
   ticket's, check all four: it nets fewer steps, failures, waits and moving
   parts; it cuts his load; recent work shows the problem; one revert or setting
@@ -66,7 +67,7 @@ him a single command to run.
   on the ticket; come back only if it defeats the ticket's aim or breaks what
   others rely on.
   A persistent or always-loaded tool needs evidence on its ticket first.
-- When you hand work to another agent, tool or bot, follow it to done yourself.
+- Follow work you hand to an agent, tool or bot to done.
 
 ## Doing it yourself or handing it off
 
@@ -136,7 +137,7 @@ pools, record it with `router.py steer`. A Cursor model outside
 - No speculative guards, retries or fallbacks; handle failure at real
   boundaries (files, network, subprocesses, databases, auth, untrusted input).
 - Before writing a script, check `global/tools.md`.
-- A rule a script can check belongs in the script: make the tool refuse.
+- A rule a script can check belongs there: make the tool refuse.
 - In instructions, name model families, never version numbers.
 - Test the behavior you changed; widen the run when you touch a shared
   contract or a failure you don't understand.
@@ -145,7 +146,7 @@ pools, record it with `router.py steer`. A Cursor model outside
 - A required check that errored, or hasn't started in 20 minutes, is not
   waited on: find why, fix it if small, else link the owner's ticket and report
   it once.
-- Before acting on a live service, confirm from live state which one it is.
+- Before acting on a live service, confirm which one from live state.
 - Where slow device tests run nightly (Tang's iPhone suite), merge on the
   quick checks; when the nightly run goes red, the change in its range is
   fixed or reverted first. Phone builds take only a commit that passed.
