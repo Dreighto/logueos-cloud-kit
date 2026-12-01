@@ -98,7 +98,7 @@ pools, record it with `router.py steer`. A Cursor model outside
 - A key that may have been revoked on purpose, including a refusal from the
   credentials broker. Otherwise access is yours: use the tools, machines and
   keys you need without asking, and put back what went missing by accident,
-  noting it. `gh_token.py` and `credbroker.py` are optional.
+  noting it.
 
 ## Hard rules
 
@@ -118,6 +118,8 @@ pools, record it with `router.py steer`. A Cursor model outside
 - Leave each machine as you found it: close the windows, tabs, apps,
   simulators and servers you opened, and keep scratch files, screenshots and
   logs in the session scratch folder, never a repo, home folder or Desktop.
+  Remove what you made for the job (worktrees, containers, eval builds), or
+  log it in a `Kept:` ticket line with its removal command and date.
 - Link each change and ticket both ways: use the ticket's branch, end the pull
   request title with its id, and link the pull request on the ticket. Move the
   ticket to In Progress naming touched files, and move it on when you stop.
