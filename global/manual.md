@@ -74,11 +74,12 @@ If a step truly needs him, prepare everything and leave him one command to run.
 Opus orchestrates; Codex builds, except large or risky changes or two Codex
 failures. Otherwise do the work yourself unless it's wide enough to split, or
 a pool is behind pace or yours eased off. Then hand bounded pieces (a task and
-its test) to `launch_worker.py --job <job> --brief <file>`; the router picks
-the model and the stall guard moves stuck workers on. Lookups run as
+its test) to `launch_worker.py --cwd <worktree> --events <log> --job <job>
+--brief <file>`; the router picks the model, the stall guard moves stuck
+workers on. Lookups run as
 `router.py run --job lookup "<task>"`. Give each helper the files, lines and
-test command, and check its real logs, CI or artifacts before accepting it.
-Cursor and opencode workers only get work done in their own worktree, and free
+test command; check its real logs, CI or artifacts before accepting it.
+Cursor and opencode workers work only in their own worktree, and free
 models never get secrets or NAS-only source. Video and web research stay in
 your session.
 
