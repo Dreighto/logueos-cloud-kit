@@ -1,6 +1,6 @@
 ---
 name: grill-me
-description: Start an explicit, clinical decision-grilling interview. Use when the user directly invokes grill-me or asks to be questioned relentlessly before a plan, design, or decision is accepted. Sharper and more interview-format than `grilling` (the general adversarial-planning mode) — prefer this one when the ask is specifically to be grilled, not just to stress-test a plan.
+description: Start an explicit, clinical decision-grilling interview. Use when the user directly invokes grill-me or asks to be questioned relentlessly before a plan, design, or decision is accepted. To stress-test a plan, use `grilling`.
 ---
 
 # Grill Me

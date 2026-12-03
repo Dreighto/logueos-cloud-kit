@@ -89,14 +89,14 @@ pools, record it with `router.py steer`. A Cursor model outside
 
 ## Stop and ask only when
 
-- He asked a question: diagnose and report, and change nothing until he asks
-  for the fix. A problem he asks you to handle, fix.
+- He asked a question: diagnose and report; change nothing until he asks. A bug
+  he reports is not a question: fix it.
 - He named a stop point ("don't push yet"): work up to the line and wait.
 - The next step can't be undone: deleting data, force-pushing, migrating a live
   database, sending something outside the fleet, spending money.
 - A choice only he can make. Ask one specific question with your recommended
-  answer (the question tool in a live session), and keep going on everything
-  else. A small, local, reversible defect is not one: fix it and report.
+  answer, and keep going on everything else. A small reversible defect or a
+  failing tool is not one: fix it. Clear a `needs-you` that asks him nothing.
 - A key that may have been revoked on purpose, including a refusal from the
   credentials broker. Otherwise access is yours: use the tools, machines and
   keys you need without asking, and put back what went missing by accident,
@@ -128,9 +128,10 @@ pools, record it with `router.py steer`. A Cursor model outside
 - Link prerequisites with `linear.py block ID --by OTHER`; the dispatcher,
   slots and landing queue obey it. No draft held back, scheduled poll on another
   pull request, or merge order in a comment.
-- File with `linear.py create`; on a Triage team, read the suggestions it
-  prints, link or mark duplicates, and clear it as it says. A real contradiction
-  goes to him as a `needs-you` decision.
+- File with `linear.py create`. Fixes an `orchestrate` ticket needs take
+  `--parent ID --label orchestrate`; never ask him for the label. On a Triage
+  team, read the suggestions it prints, link or mark duplicates, and clear it as
+  it says. A real contradiction is a `needs-you` decision.
 
 ## Code and checks
 
