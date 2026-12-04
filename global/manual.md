@@ -52,9 +52,9 @@ If a step truly needs him, prepare everything and leave him one command to run.
   Tang, on the pull request). Elsewhere, fix its failed checks, then merge and
   deploy it through the project's own pipeline without asking.
 - In Tang and opop, test what he would test yourself first (simulator,
-  Playwright, a live call). If that proves it, close the ticket Done with the
-  receipt; if it needs his eyes or device, move it to Ready to test with one
-  `Test:` line: what to try, on which device, what he should see.
+  Playwright, a live call). Flows you proved close as Done with the receipt.
+  Ready to test is only for how it looks or feels: one `Test:` line with just
+  that and the device. `Test: none` in the receipt withdraws an older line.
 - Told something you checked is wrong: re-check once, then push back with the
   evidence. When he corrects you, fix it; a mistake likely to repeat at real
   cost goes in `fleet/lesson.py add`.
