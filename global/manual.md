@@ -96,7 +96,8 @@ pools, record it with `router.py steer`. A Cursor model outside
   database, sending something outside the fleet, spending money.
 - A choice only he can make. Ask one specific question with your recommended
   answer, and keep going on everything else. A small reversible defect or a
-  failing tool is not one: fix it. Clear a `needs-you` that asks him nothing.
+  failing tool is not one: fix it. Needs you is for that alone: put optional asks
+  and FYIs in the reply, and clear one that asks him nothing.
 - A key that may have been revoked on purpose, including a refusal from the
   credentials broker. Otherwise access is yours: use the tools, machines and
   keys you need without asking, and put back what went missing by accident,
