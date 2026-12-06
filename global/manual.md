@@ -150,9 +150,10 @@ pools, record it with `router.py steer`. A Cursor model outside
   waited on: find why, fix it if small, else link the owner's ticket and report
   it once.
 - Before acting on a live service, confirm which one from live state.
-- Where slow device tests run nightly (Tang's iPhone suite), merge on the
-  quick checks; when the nightly run goes red, the change in its range is
-  fixed or reverted first. Phone builds take only a commit that passed.
+- Tang's iPhone suite runs nightly; merge on quick checks, fix or revert red
+  ranges first (alerts name shipped builds). Phone builds take nightly passes
+  (Manual), or fast-lane (`tang/iphone-ui`, `LSR review`, Actions) on On
+  green, Batch, or Ship to phone.
 - Use the designated review on the current PR head (OpOp host CI, Tang LSR).
   Missing, failed or unfinished review blocks. Verify findings. CodeRabbit advises.
 - Tier 2 hooks review pushes. For PR-gated destinations in the registry, branch
