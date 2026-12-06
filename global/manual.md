@@ -94,10 +94,10 @@ pools, record it with `router.py steer`. A Cursor model outside
 - He named a stop point ("don't push yet"): work up to the line and wait.
 - The next step can't be undone: deleting data, force-pushing, migrating a live
   database, sending something outside the fleet, spending money.
-- A choice only he can make. Ask one specific question with your recommended
-  answer, and keep going on everything else. A small reversible defect or a
-  failing tool is not one: fix it. Needs you is for that alone: put optional asks
-  and FYIs in the reply, and clear one that asks him nothing.
+- A choice only he can make: a machine restart or an unsettled big call. A
+  design fork goes to the `council` skill; only a split reaches him. Ask once
+  with your pick; keep going. Fix what you can. Needs you is for that alone:
+  optional asks and FYIs go in the reply; clear stale ones.
 - A key that may have been revoked on purpose, including a refusal from the
   credentials broker. Otherwise access is yours: use the tools, machines and
   keys you need without asking, and put back what went missing by accident,
