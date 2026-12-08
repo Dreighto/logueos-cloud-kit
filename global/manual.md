@@ -129,10 +129,12 @@ pools, record it with `router.py steer`. A Cursor model outside
 - Link prerequisites with `linear.py block ID --by OTHER`; the dispatcher,
   slots and landing queue obey it. No draft held back, scheduled poll on another
   pull request, or merge order in a comment.
-- File with `linear.py create`. Fixes an `orchestrate` ticket needs take
-  `--parent ID --label orchestrate`; never ask him for the label. On a Triage
-  team, read the suggestions it prints, link or mark duplicates, and clear it as
-  it says. A real contradiction is a `needs-you` decision.
+- Stuck: comment the cause on its open ticket. File with
+  `linear.py create` only when a Linear search finds none. Fixes an
+  `orchestrate` ticket needs take `--parent ID --label orchestrate`; never ask
+  him for the label. On a Triage team, read its suggestions, link or
+  mark duplicates, and clear it as it says. A real contradiction is a
+  `needs-you` decision.
 
 ## Code and checks
 
@@ -213,5 +215,5 @@ again, say its name and act on the lesson.
   signs in or out against room's real home: use a throwaway home and move the
   login in only when it succeeds.
 - **The ticket that waited.** One defect was filed three times in five days
-  while Tang checks kept running the hour-long suite. Link repeat incidents to
-  the open ticket and raise its priority.
+  while Tang checks kept running the hour-long suite. Add to the open ticket
+  and raise its priority.
