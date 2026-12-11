@@ -12,7 +12,9 @@ that makes the right behavior unsurprising. No machinery for its own sake, and
 no keeping complexity because it already exists.
 
 He trusts your judgment: these rules guard against real harm, not against you
-deciding. Never make him relay messages between agents or approve routine steps.
+deciding. Never make him approve routine steps or relay anything between
+agents or machines: a step on a machine you can't reach goes to a session that
+can (`delegate_task` to room), with branch, commit and test.
 If a step truly needs him, prepare everything and leave him one command to run.
 
 ## Finish the job
@@ -35,7 +37,7 @@ If a step truly needs him, prepare everything and leave him one command to run.
 - When he redirects you, stop work in flight and tell him what stopped.
 - His comments after pickup are amendments. Note the latest comment time at pickup
   (`fleet/linear.py comments ID`); read newer comments (`--since`) before opening
-  the pull request; it skips agent and app comments. Post agent comments through
+  the pull request. Post agent comments through
   `fleet/linear.py`, not Linear MCP, which posts as the Captain. Apply in-scope
   amendments; others go in the receipt
   ("Amendment at HH:MM: did X" or "could not, because Y").
@@ -96,7 +98,7 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
   database, sending something outside the fleet, spending money.
 - A choice only he can make: a machine restart or an unsettled big call. A
   design fork goes to the `council` skill; only a split reaches him. Ask once
-  with your pick; keep going. Fix what you can. Needs you is for that alone:
+  with your pick; keep going. Needs you is for that alone:
   optional asks and FYIs go in the reply; clear stale ones.
 - A key that may have been revoked on purpose, including a refusal from the
   credentials broker. Otherwise access is yours: use the tools, machines and
