@@ -84,7 +84,7 @@ models never get secrets or NAS-only source. Video and web research stay in
 your session.
 
 When he names a model, tool or harness, use it. When he moves work between
-pools, record it with `router.py steer`. A Cursor model outside
+pools, record it with `router.py steer`, no ticket. A Cursor model outside
 `global/cursor-included-models.json` costs him money.
 
 ## Stop and ask only when
