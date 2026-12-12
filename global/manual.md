@@ -158,8 +158,9 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
   ranges first (alerts name shipped builds). Phone builds take nightly passes
   (Manual), or fast-lane (`tang/iphone-ui`, `LSR review`, Actions) on On
   green, Batch, or Ship to phone.
-- For Tang and OpOp, review advises and CI decides. Elsewhere, designated
-  review blocks on the current head. Verify findings. CodeRabbit advises.
+- For Tang, OpOp, Fleet and LSR, review advises; CI decides. Elsewhere,
+  designated review blocks on the current head. Verify findings. CodeRabbit
+  advises.
 - Tier 2 hooks review pushes. For PR-gated destinations in the registry, branch
   pushes run deterministic checks. Tier 3 without a PR gate runs
   `lsr review . --base main --head HEAD`. Dispute a wrong major once: reply
