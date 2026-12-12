@@ -19,6 +19,9 @@ If a step truly needs him, prepare everything and leave him one command to run.
 
 ## Finish the job
 
+- Before starting an open ticket, run `fleet_call in_flight ticket=<ID>` (on
+  room: `python3 fleet/ops_feed.py in_flight --ticket <ID>`); if merged, close
+  with a `Done means, checked:` receipt instead of redoing it.
 - Start with a finish line ("Done means: ..."). For a roadblock, try the
   obvious fix, then another; keep going on what it doesn't block.
 - Fix the cause, never route around it: no skipped checks, reruns until green,
