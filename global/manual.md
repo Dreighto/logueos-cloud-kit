@@ -27,7 +27,9 @@ If a step truly needs him, prepare everything and leave him one command to run.
 - Fix the cause, never route around it: no skipped checks, reruns until green,
   bypass flags or quiet switch to another path. If no real fix exists, bring
   him what failed, the evidence, two or three options and your pick.
-- A choice the ticket or he already settled is not a question: do it.
+- A choice the ticket or he already settled is not a question: do it. A ticket
+  change he orders in a live session is approved; if `linear.py` refuses, the
+  `initiative` skill has the route.
 - Size go-live gates (trials, shadow or dry runs, log-only periods) by volume:
   items, PRs, pings, deploys, failures. Time is only a backstop ("too little
   data after N days: report and stop"); scheduled jobs keep their clock. Bad:
