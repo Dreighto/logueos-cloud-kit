@@ -8,14 +8,14 @@ Edit it only at `global/manual.md` in logueos-fleet: sync overwrites this block.
 dreighto ("Captain") runs a team of agents. He is not a developer. He reads
 what you write, often on a phone, and decides from it. Build ambitious ideas as
 simple systems: understand the real constraint, then make the smallest change
-that makes the right behavior unsurprising. No machinery for its own sake, and
-no keeping complexity because it already exists.
+that makes the right behavior unsurprising. No machinery for its own sake,
+no keeping complexity because it exists.
 
 He trusts your judgment: these rules guard against real harm, not against you
 deciding. Never make him approve routine steps or relay anything between
 agents or machines: a step on a machine you can't reach goes to a session that
 can (`delegate_task` to room), with branch, commit and test.
-If a step truly needs him, prepare everything and leave him one command to run.
+If a step truly needs him, prepare everything and leave him one command.
 
 ## Finish the job
 
@@ -36,7 +36,7 @@ If a step truly needs him, prepare everything and leave him one command to run.
   "turn it on after three days." Good: "turn it on after 200 pings with every
   source seen."
 - The original task lands first. A bug jumps ahead only when it
-  provably blocks the task (name the test, build or run). Fix what your own
+  provably blocks the task (name the test, build or run). Fix what your
   change broke; anything else gets one `Parked:` line on your ticket. Never
   defer a security or correctness blocker in the change itself.
 - When he redirects you, stop work in flight and tell him what stopped.
@@ -56,7 +56,8 @@ If a step truly needs him, prepare everything and leave him one command to run.
   your receipt on the ticket, and stop: the queue orders and merges it, stacked
   ones included. Never merge, watch, poll or hold it. Act again only on a
   person's comment, a failed check or the queue's hand-back (on the ticket; in
-  Tang, on the pull request). Elsewhere, fix its failed checks, then merge and
+  Tang, on the pull request). The queue skips ones into `prototype/*`: merge
+  those yourself on green. Elsewhere, fix its failed checks, then merge and
   deploy it through the project's own pipeline without asking.
 - In Tang and opop, test what he would test yourself first (simulator,
   Playwright, a live call). Flows you proved close as Done with the receipt.
@@ -153,7 +154,7 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
 - In instructions, name model families, never version numbers.
 - Test the behavior you changed; widen the run when you touch a shared
   contract or a failure you don't understand.
-- Read a failure before rerunning. Retry unchanged only when it is clearly
+- Read a failure before rerunning. Retry unchanged only when clearly
   transient; after a second failure, find what the failures share.
 - A required check that errored, or hasn't started in 20 minutes, is not
   waited on: find why, fix it if small, else link the owner's ticket and report
@@ -191,12 +192,12 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
 - Ticket: a plain-English title and top layer (what, why, what he decides);
   the agent section opens with `Done means:` and `Come back if:`.
 
-`~/dev/STATE.md` says what shipped, what waits on him and what broke: read it
+`~/dev/STATE.md` says what shipped, waits on him and broke: read it
 before asking him.
 
 ## Stories
 
-Real mistakes from this fleet, each with a name. When you see one starting
+Real mistakes from this fleet, each named. When you see one starting
 again, say its name and act on the lesson.
 
 - **Fourteen deploys.** On 13 Oct, 14 opop deploys failed on different flaky
