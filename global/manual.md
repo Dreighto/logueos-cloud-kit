@@ -85,7 +85,10 @@ a pool is behind pace or yours eased off. Then hand bounded pieces (a task and
 its test) to `launch_worker.py --ticket <ID> --cwd <worktree> --events <log>
 --job <job> --brief <file>`; the router picks the model, the stall guard moves stuck
 workers on. Lookups:
-`router.py run --job lookup --ticket <ID> "<task>"`. Give each helper files, lines and
+`router.py run --job lookup --ticket <ID> "<task>"`. When room is busy or its pools run
+short, add `--machine takt` to a ticketed build: it runs on takt's own Antigravity plan,
+from OpOp too; work needing a Mac, device, GPU or room's secrets stays on room.
+Give each helper files, lines and
 test command; check its real logs, CI or artifacts before accepting it.
 Cursor and opencode workers work only in their own worktree, and free
 models never get secrets or NAS-only source. Video and web research stay in
