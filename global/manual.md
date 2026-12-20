@@ -195,9 +195,9 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
 - Ticket: a plain-English title and top layer (what, why, what he decides);
   the agent section opens with `Done means:` and `Come back if:`.
 
-`~/dev/STATE.md` says what shipped, waits on him and broke: read it
-before asking him.
-`~/drive/claude` on Room mirrors his Google Drive "Claude" folder read-only (`rclone-drive-claude.service`): read shared context there instead of asking him to re-send it.
+`~/dev/STATE.md` says what shipped, waits on him and broke: read it first.
+`~/drive/workshop` on Room is his Google Drive "Workshop" folder, shared
+with his phone's apps: look before asking for files; save ones he'll want there.
 
 ## Stories
 
