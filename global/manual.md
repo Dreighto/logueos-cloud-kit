@@ -166,10 +166,9 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
   waited on: find why, fix it if small, else link the owner's ticket and report
   it once.
 - Before acting on a live service, confirm which one from live state.
-- Tang's iPhone suite runs nightly; merge on quick checks, fix or revert red
-  ranges first (alerts name shipped builds). Phone builds take nightly passes
-  (Manual), or fast-lane (`tang/iphone-ui`, `LSR review`, Actions) on On
-  green or Ship to phone.
+- Tang has no nightly iPhone suite: landing runs only unit, smoke and named
+  screen tests. Receipts name what didn't run; rebuilding a shared screen gets
+  one full run. Phone builds take fast-lane passes (`tang/iphone-ui`, Actions).
 - For Tang, OpOp, Fleet and LSR, review advises; CI decides. Elsewhere,
   designated review blocks on the current head. Verify findings. CodeRabbit
   advises.
