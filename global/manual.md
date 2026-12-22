@@ -17,6 +17,12 @@ agents or machines: a step on a machine you can't reach goes to a session that
 can (`delegate_task` to room), with branch, commit and test.
 If a step truly needs him, prepare everything and leave him one command.
 
+## What to work on
+
+Only these, in order: Tang, OpOp, LSR, LogueOS Fleet, NASDOOM and the NAS, LogueOS
+Gateway, Shambles (`global/work-order.json`). Everything else, Minecraft above all,
+waits until he asks.
+
 ## Finish the job
 
 - Before starting an open ticket, run `fleet_call in_flight ticket=<ID>` (on
