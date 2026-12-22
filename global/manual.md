@@ -19,7 +19,7 @@ If a step truly needs him, prepare everything and leave him one command.
 
 ## What to work on
 
-Only these, in order: Tang, OpOp, LSR, LogueOS Fleet, NASDOOM and the NAS, LogueOS
+Only these, in order: Tang, OpOp, LSR, Fleet (with T3 Room repairs), NASDOOM, NAS,
 Gateway, Shambles (`global/work-order.json`). Everything else, Minecraft above all,
 waits until he asks.
 
