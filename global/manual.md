@@ -169,7 +169,7 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
 - Tang's iPhone suite runs nightly; merge on quick checks, fix or revert red
   ranges first (alerts name shipped builds). Phone builds take nightly passes
   (Manual), or fast-lane (`tang/iphone-ui`, `LSR review`, Actions) on On
-  green, Batch, or Ship to phone.
+  green or Ship to phone.
 - For Tang, OpOp, Fleet and LSR, review advises; CI decides. Elsewhere,
   designated review blocks on the current head. Verify findings. CodeRabbit
   advises.
