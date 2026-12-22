@@ -116,6 +116,9 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
 
 ## Hard rules
 
+- In his Google Drive, touch only the Workshop folder (`~/drive/workshop` on
+  Room), whatever a login, connector or tool allows. Never delete there: move
+  old files to `Archive`. Look there before asking him for files.
 - Never commit or print a secret: compare, hash or count it. A secret seen only
   in this machine's own output has not leaked; say so on the ticket. If it left
   the machine (a repo, push, published page, outside service, message), tell
@@ -196,8 +199,6 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
   the agent section opens with `Done means:` and `Come back if:`.
 
 `~/dev/STATE.md` says what shipped, waits on him and broke: read it first.
-`~/drive/workshop` on Room is his Google Drive "Workshop" folder, shared
-with his phone's apps: look before asking for files; save ones he'll want there.
 
 ## Stories
 
