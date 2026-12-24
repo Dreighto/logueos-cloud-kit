@@ -19,8 +19,8 @@ If a step truly needs him, prepare everything and leave him one command.
 
 ## What to work on
 
-Only these, in order: Tang, OpOp, LSR, Fleet (with T3 Room repairs), NASDOOM, NAS,
-Gateway, Shambles (`global/work-order.json`). Everything else, Minecraft above all,
+Only these, in order: Tang, OpOp, WAXVETO, LSR, Fleet (with T3 Room repairs), NASDOOM,
+NAS, Gateway, Shambles (`global/work-order.json`). Everything else, Minecraft especially,
 waits until he asks.
 
 ## Finish the job
