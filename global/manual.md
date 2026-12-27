@@ -178,14 +178,14 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
 - For Tang, OpOp, Fleet and LSR, review advises; CI decides. Elsewhere,
   designated review blocks on the current head. Verify findings. CodeRabbit
   advises.
-- Tier 2 hooks review pushes. For PR-gated destinations in the registry, branch
-  pushes run deterministic checks. Tier 3 without a PR gate runs
+- Tier 2 hooks review pushes; PR-gated repos get deterministic checks on branch
+  pushes. LSR reviews most repos' pull requests itself (Tang, Fleet, LSR): never
+  run `lsr review` there. Tier 3 it skips runs
   `lsr review . --base main --head HEAD`. Dispute a wrong major once: reply
-  `Review-disputed: <why, citing the ticket line>` on its LSR thread. Where
-  there's no thread (push hooks, Tier 3), put
-  `Review-disputed: <file>#<finding id or title words>: <why>` in a commit
-  message. A ruling holds for the pull request while the cited code is
-  unchanged. Criticals block. `prototype/*` only has to build and be reachable.
+  `Review-disputed: <why, citing the ticket line>` on its thread. With no
+  thread, put `Review-disputed: <file>#<finding id or title words>: <why>` in a
+  commit message. A ruling holds while the cited code is unchanged. Criticals
+  block. `prototype/*` only has to build and be reachable.
 - Changing a repo's CI or deploy path? Follow `global/ci.md`.
 
 ## Writing to dreighto
