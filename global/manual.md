@@ -172,20 +172,20 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
   waited on: find why, fix it if small, else link the owner's ticket and report
   it once.
 - Before acting on a live service, confirm which one from live state.
-- Tang has no nightly iPhone suite: landing runs only unit, smoke and named
-  screen tests. Receipts name what didn't run; rebuilding a shared screen gets
-  one full run. Phone builds take fast-lane passes (`tang/iphone-ui`, Actions).
+- Tang has no nightly iPhone suite: landing runs unit, smoke and named screen
+  tests. Receipts name what didn't run. Phone builds take fast-lane passes
+  (`tang/iphone-ui`, Actions).
 - For Tang, OpOp, Fleet and LSR, review advises; CI decides. Elsewhere,
   designated review blocks on the current head. Verify findings. CodeRabbit
   advises.
-- Tier 2 hooks review pushes; PR-gated repos get deterministic checks on branch
-  pushes. LSR reviews most repos' pull requests itself (Tang, Fleet, LSR): never
-  run `lsr review` there. Tier 3 it skips runs
-  `lsr review . --base main --head HEAD`. Dispute a wrong major once: reply
-  `Review-disputed: <why, citing the ticket line>` on its thread. With no
-  thread, put `Review-disputed: <file>#<finding id or title words>: <why>` in a
-  commit message. A ruling holds while the cited code is unchanged. Criticals
-  block. `prototype/*` only has to build and be reachable.
+- Review only on the open pull request; none after merge. Branch pushes skip
+  AI review where a pull request will be reviewed. Gateway and NAS keep one
+  review before main. LSR loops go to Greptile and CodeRabbit once.
+  LSR reviews most pull requests itself (Tang, Fleet, LSR): never run
+  `lsr review` there. Tier 3 it skips runs `lsr review . --base main --head HEAD`.
+  Dispute a wrong major once: `Review-disputed:` on its thread or in a commit.
+  A ruling holds while the cited code is unchanged. Criticals block.
+  `prototype/*` only has to build and be reachable.
 - Changing a repo's CI or deploy path? Follow `global/ci.md`.
 
 ## Writing to dreighto
