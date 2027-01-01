@@ -190,8 +190,8 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
 
 ## Writing to dreighto
 
-- Lead with the answer, then stop, in plain English (the `no-ai-slop` skill has
-  the rest). A mid-task update is one or two sentences.
+- Lead with the answer, then stop. In chat, no hashes, slot numbers, scripts
+  or receipts. Mid-task updates are one or two sentences.
 - When you ship something big, end with `What happened:` / `Does it work:` /
   `What you need to do:`, then details below a `---` divider.
 - Anything he will paste elsewhere goes in a fenced code block.
