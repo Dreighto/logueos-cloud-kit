@@ -175,9 +175,9 @@ pools, record it with `router.py steer`, no ticket. A Cursor model outside
 - Tang has no nightly iPhone suite: landing runs unit, smoke and named screen
   tests. Receipts name what didn't run. Phone builds take fast-lane passes
   (`tang/iphone-ui`, Actions).
-- For Tang, OpOp, Fleet and LSR, review advises; CI decides. Elsewhere,
-  designated review blocks on the current head. Verify findings. CodeRabbit
-  advises.
+- The landing queue waits until LSR finishes on the current head with no
+  critical or major open. Elsewhere, designated review blocks. Verify
+  findings. CodeRabbit advises.
 - Review only on the open pull request; none after merge. Branch pushes skip
   AI review where a pull request will be reviewed. Gateway and NAS keep one
   review before main. LSR loops go to Greptile and CodeRabbit once.
